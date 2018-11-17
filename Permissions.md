@@ -14,8 +14,8 @@
 
 **/terreno msg** `mechaprotect.msg`
 
-**/terreno meusterrenos** `mechaprotect.meusterrenos`
+**/terreno lista** `mechaprotect.meusterrenos`
 
-**/terreno infoarea** `mechaprotect.infoarea`
+**/terreno info** `mechaprotect.infoarea`
 
-**/terreno valores** `mechaprotect.valores`
+**/terreno valor** `mechaprotect.valores`
