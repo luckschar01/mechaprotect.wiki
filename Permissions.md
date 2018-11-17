@@ -1,4 +1,4 @@
-### COMANDOS
+### PERMISSIONS
 
 **/terrenos comprar** `mechaprotect.comprar`
 
