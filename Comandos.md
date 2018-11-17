@@ -21,11 +21,11 @@
 **/terreno msg (Name) (Greeating Message)** -
 	`(Adicionar uma mensagem de entrada do Terreno)`
 
-**/terreno meusterrenos** -
+**/terreno lista** -
 	`(Ver a lista de seus Terrenos)`
 
 **/terreno infoarea** -
 	`(Ver informações do Terreno)`
 
-**/terreno valores** -
+**/terreno valor** -
 	`(Ver o valor do seu Terreno)`
